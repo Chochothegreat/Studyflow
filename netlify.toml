@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/"
+  to = "/studyflow.html"
+  status = 200
